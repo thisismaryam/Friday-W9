@@ -27,6 +27,10 @@ def load_cases(path=QUESTIONS):
     cases = []
     # TODO 7 (deck s3-w9-d5, note "One case per line"): open path with encoding="utf-8", go through it
     #   line by line, skip lines that are only spaces, and add json.loads(line) for each other line to cases.
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            if line.strip():
+                cases.append(json.loads(line))
     return cases
 
 
@@ -66,7 +70,7 @@ def call_model(messages):
     if not base or not os.environ.get("FRIDAY_MODEL"):
         raise SystemExit("set MODEL_BASE_URL, MODEL_API_KEY and FRIDAY_MODEL first (as for your Season 2 FRIDAY), or run with --fake")
     body = json.dumps({"model": os.environ["FRIDAY_MODEL"], "temperature": 0, "messages": messages}).encode()
-    headers = {"Content-Type": "application/json", "Authorization": "Bearer " + os.environ.get("MODEL_API_KEY", "")}
+    headers = {"Content-Type": "application/json", "User-Agent": "barbie/1.0", "Authorization": "Bearer " + os.environ.get("MODEL_API_KEY", "")}
     for attempt in range(5):
         req = urllib.request.Request(base + "/chat/completions", data=body, headers=headers, method="POST")
         try:
