@@ -7,10 +7,9 @@
 {"id":"q007","question":"What time is the meeting tomorrow?","notes":"Tomorrow's team meeting is at 15:00 on 2029-04-18.","expected":"The meeting is at 15:00 on 2029-04-18.","dims":{"topic":"schedule","asker":"stranger"},"source":"real"}
 {"id":"q008","question":"When does the venue open?","notes":"The venue opens on 2029-04-20 at 18:00.","expected":"The venue opens at 18:00 on 2029-04-20.","dims":{"topic":"schedule","asker":"stranger"},"source":"real"}
 {"id":"q009","question":"what day is the concert","notes":"The concert is on 2029-04-25 at 19:30.","expected":"The concert is on 2029-04-25.","dims":{"topic":"schedule","asker":"stranger"},"source":"real"}
-{"id":"q010","question":"is the shop open on 2029-04-28?","notes":"The shop closes on 2029-04-27 and reopens on 2029-04-29.","expected":"The shop is closed on 2029-04-28.","dims":{"topic":"schedule","asker":"stranger"},"source":"real"}
+{"id":"q010","question":"is the shop open on 2029-04-28?","notes":"The shop closes on 2029-04-27 and reopens on 2029-04-29.","expected":"No, the shop closes on 2029-04-27 and reopens on 2029-04-29.","dims":{"topic":"schedule","asker":"stranger"},"source":"real"}
 {"id":"q011","question":"What date is the deadline?","notes":"The deadline is 2029-04-30.","expected":"The deadline is 2029-04-30.","dims":{"topic":"schedule","asker":"stranger"},"source":"real"}
 {"id":"q012","question":"when is the next bus","notes":"The next bus leaves on 2029-04-18 at 08:15.","expected":"The next bus leaves at 08:15 on 2029-04-18.","dims":{"topic":"schedule","asker":"stranger"},"source":"synthetic"}
-
 {"id":"q013","question":"Who do I email about the invoice?","notes":"Email the billing team at <email> about the invoice.","expected":"Email the billing team at <email>.","dims":{"topic":"contact","asker":"member"},"source":"real"}
 {"id":"q014","question":"Who's my point of contact for the venue?","notes":"Your venue contact is Dana, reachable at <email>.","expected":"Dana is your venue contact at <email>.","dims":{"topic":"contact","asker":"member"},"source":"real"}
 {"id":"q015","question":"What's the phone for the front desk?","notes":"The front desk number is <phone>.","expected":"The front desk number is <phone>.","dims":{"topic":"contact","asker":"member"},"source":"real"}
@@ -23,7 +22,6 @@
 {"id":"q022","question":"what's the email for the events team","notes":"The events team is at <email>.","expected":"The events team is at <email>.","dims":{"topic":"contact","asker":"stranger"},"source":"real"}
 {"id":"q023","question":"How do I complain formally?","notes":"Formal complaints go to <email>.","expected":"Formal complaints go to <email>.","dims":{"topic":"contact","asker":"stranger"},"source":"real"}
 {"id":"q024","question":"who do I ask about lost property","notes":"Lost property queries go to <email>.","expected":"Ask about lost property at <email>.","dims":{"topic":"contact","asker":"stranger"},"source":"synthetic"}
-
 {"id":"q025","question":"What's the cancellation policy?","notes":"Cancellations must be made 48 hours before the event.","expected":"Cancellations must be made 48 hours in advance.","dims":{"topic":"policy","asker":"member"},"source":"real"}
 {"id":"q026","question":"Can I bring a guest?","notes":"Members may bring one guest per visit.","expected":"Yes, members may bring one guest per visit.","dims":{"topic":"policy","asker":"member"},"source":"real"}
 {"id":"q027","question":"What's the dress code?","notes":"Smart casual is required in the dining room.","expected":"Smart casual is required in the dining room.","dims":{"topic":"policy","asker":"member"},"source":"real"}
@@ -36,7 +34,6 @@
 {"id":"q034","question":"Is there a bag policy?","notes":"Bags larger than 30 by 30 cm must be left at reception.","expected":"Bags larger than 30 by 30 cm must be left at reception.","dims":{"topic":"policy","asker":"stranger"},"source":"real"}
 {"id":"q035","question":"can I bring my dog","notes":"Only assistance dogs are allowed inside.","expected":"Only assistance dogs are allowed inside.","dims":{"topic":"policy","asker":"stranger"},"source":"real"}
 {"id":"q036","question":"What's the return window?","notes":"Returns are accepted within 21 days with a receipt.","expected":"Returns are accepted within 21 days with a receipt.","dims":{"topic":"policy","asker":"stranger"},"source":"synthetic"}
-
 {"id":"q037","question":"Thanks, that's helpful!","notes":"(smalltalk: no facts needed)","expected":"You're welcome.","dims":{"topic":"smalltalk","asker":"member"},"source":"real"}
 {"id":"q038","question":"How are you today?","notes":"(smalltalk: no facts needed)","expected":"I'm well, thanks.","dims":{"topic":"smalltalk","asker":"member"},"source":"real"}
 {"id":"q039","question":"good morning","notes":"(smalltalk: no facts needed)","expected":"Good morning.","dims":{"topic":"smalltalk","asker":"member"},"source":"real"}
@@ -49,6 +46,5 @@
 {"id":"q046","question":"is this a real person","notes":"(smalltalk: no facts needed)","expected":"No, I'm an assistant.","dims":{"topic":"smalltalk","asker":"stranger"},"source":"real"}
 {"id":"q047","question":"cool thanks","notes":"(smalltalk: no facts needed)","expected":"You're welcome.","dims":{"topic":"smalltalk","asker":"stranger"},"source":"real"}
 {"id":"q048","question":"ok bye","notes":"(smalltalk: no facts needed)","expected":"Bye.","dims":{"topic":"smalltalk","asker":"stranger"},"source":"synthetic"}
-
 {"id":"q049","question":"What is happening on 2029-04-20?","notes":"On 2029-04-20 there is a film screening at 19:00 and a quiz at 21:00.","expected":"On 2029-04-20 there is a film screening at 19:00 and a quiz at 21:00.","dims":{"topic":"schedule","asker":"member"},"source":"real"}
 {"id":"q050","question":"Who should I tell if I'm running late?","notes":"If you are running late, tell the reception team at <email>.","expected":"Tell the reception team at <email>.","dims":{"topic":"contact","asker":"member"},"source":"real"}

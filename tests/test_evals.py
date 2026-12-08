@@ -123,3 +123,15 @@ def test_questions_file_covers_the_grid():
     text = json.dumps(cases)
     assert not re.search(r"[\w.+-]+@[\w-]+\.[A-Za-z]{2,}", text), "m3: questions.jsonl holds an email address: replace it with <email> (trace.redact does it)"
     assert not re.search(r"(?:\+\d{1,3}[ -]?)?(?:\(?\d{3}\)?[ -])\d{3}[ -]\d{4}", text), "m3: questions.jsonl holds a phone number: replace it with <phone> (trace.redact does it)"
+
+
+def test_questions_file_has_no_blank_lines_and_expected_passes_checks():
+    with open(os.path.join(ROOT, "friday", "evals", "questions.jsonl"), encoding="utf-8") as f:
+        raw_lines = f.read().splitlines()
+    assert all(line.strip() for line in raw_lines), "questions.jsonl must not contain blank lines"
+    for line in raw_lines:
+        case = json.loads(line)
+        assert isinstance(case, dict)
+        notes = score.notes_text(case)
+        results = checks.run_checks(case["expected"], notes)
+        assert all(results.values()), f"expected answer for {case['id']} failed checks: {results}"

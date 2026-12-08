@@ -22,8 +22,10 @@ from friday.evals.checks import run_checks  # noqa: E402
 QUESTIONS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "questions.jsonl")
 
 
-def load_cases(path=QUESTIONS):
+def load_cases(path=None):
     """Every case in a JSON Lines file: one JSON object per line. Blank lines are skipped."""
+    if path is None:
+        path = QUESTIONS
     cases = []
     # TODO 7 (deck s3-w9-d5, note "One case per line"): open path with encoding="utf-8", go through it
     #   line by line, skip lines that are only spaces, and add json.loads(line) for each other line to cases.
